@@ -1,26 +1,27 @@
-#Exercício 1 - Isto é um algoritmo válido?
+## Exercício 1 - Isto é um algoritmo válido?
 
-## a. "Some dois números."
-
-**Resposta:**  Sim.
-
-======================================================
-
-## b. "Leia um número. Se for positivo, mostre 'positivo'. Senão, mostre 'negativo'."
+# a. "Some dois números."
 
 **Resposta:**  Sim.
 
 ======================================================
 
-## c.Fique repetindo até acabar."
+# b. "Leia um número. Se for positivo, mostre 'positivo'. Senão, mostre 'negativo'."
+
+**Resposta:**  Sim.
+
+======================================================
+
+# c.Fique repetindo até acabar."
 
 **Resposta:** Não.  
 
 **Justificativa:**
 O comando apresenta ambiguidade, não sendo capaz de identificar o que será repetido, falta informações para tornalo mais entendível.
+
 ======================================================
 
-## d."Pegue um ingrediente qualquer e cozinhe."
+# d."Pegue um ingrediente qualquer e cozinhe."
 
 **Resposta:**  Não.
 
