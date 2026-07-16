@@ -1,12 +1,12 @@
-## Exercício 4 - Refinamento sucessivo
+# Exercício 4 - Refinamento sucessivo
 
-# Aplique a técnica do refinamento sucessivo(visão geral -> detalhamento) para o problema:
+## Aplique a técnica do refinamento sucessivo(visão geral -> detalhamento) para o problema:
 
 *“Um sistema de caixa de supermercado deve registrar os itens de uma compra, calcular o
 subtotal, aplicar desconto se o cliente tiver cartão fidelidade (5%) e mostrar o total a
 pagar.”*
 
-# Visão geral
+## Visão geral
 
 '''texto
 1 - Registrar itens
@@ -16,7 +16,7 @@ pagar.”*
 '''
 ===========================================================
 
-# Detalhamento
+## Detalhamento
 
 '''texto
 

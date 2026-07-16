@@ -1,6 +1,6 @@
-## Exercício 2 - Pseudocódigo
+# Exercício 2 - Pseudocódigo
 
-# a. Calcular a área de um retângulo (Base x altura)
+## a. Calcular a área de um retângulo (Base x altura)
 
 '''text
 Início
@@ -15,7 +15,7 @@ Fim
 '''
 ======================================================
 
-# b. Verificar se um número é par ou ímpar
+## b. Verificar se um número é par ou ímpar
 
 '''text
 Início
@@ -32,7 +32,7 @@ Fim
 
 ======================================================
 
-# c. Encontrar o maior entre três números
+## c. Encontrar o maior entre três números
 
 '''text
 Início
